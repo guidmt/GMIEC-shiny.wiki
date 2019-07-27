@@ -1,5 +1,3 @@
-### Input and output
-
 ## INPUT FILE:
 
 **omics data**: gene-expression, copy-number, epigenetics and mutations data in the form of tab-delimited files. In the case the genetic variants data, the user might create a file with only the mutations of interest (e.g. with deleterious variants).  **A maximum number of two datasets are required to run one analysis with GMIEC.**
