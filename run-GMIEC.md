@@ -24,3 +24,4 @@ GMIC can receive 2 or 4 omics dataset (default). For the analysis of only 2 data
 **Number of clusters (k):**
 Define the number of clusters to use for the segmentation of the data after random forest and the logic rules.  The number of clusters depends on the type of data and the length of genes upload (or identify after annotation). For short gene-list (e.g. <50) use a low number of clusters (e.g. 5). Otherwise run GMIEC with more clusters (e.g. 15).
 
+**After that the files are upload, and the options defined, click on run analysis. Wait for the window that highlight the end of the analysis. Click on download to get the results of GMIEC.**
