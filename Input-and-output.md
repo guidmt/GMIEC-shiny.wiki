@@ -1,0 +1,15 @@
+### Input and output
+The input files required by GMIEC are:
+
+**omics data**: gene-expression, copy-number, epigenetics and mutations data in the form of tab-delimited files. In the case the genetic variants data, the user might create a file with only the mutations of interest (e.g. with deleterious variants).  **A maximum number of two datasets are required to run one analysis with GMIEC.**
+
+_drugs-genes table:_ a tab delimited file with the association between genes and drugs. The user can create a custom file selecting only the drugs and genes that are important for the disease of interest.**This file is mandatory.**
+**clinical data**: a tab delimited file with clinical variables to include in the analysis. **This file is mandatory.** When this file is not available, the user can create one in which the first column contains the id of samples and the other columns contains “false” variables in which the cells containing a string (e.g. not available). 
+
+| sample_id     | false_clinical_variable|
+| ------------- | ------------- |
+| ID1 | "not_available" |
+| ID2 | "not_available" |
+
+**list of genes**: a list of genes of interest (e.g. genes of a pathway). The list of genes can be directly uploaded by the user. Otherwise if the user provides a file with genomic coordinates, the list of genes is obtained through an annotation step.  
+
