@@ -17,4 +17,8 @@ GMIC can receive 2 or 4 omics dataset (default). For the analysis of only 2 data
 Type of algorithms:
 1. **random forest + k-means**: **the most important and useful option implemented in GMIEC**. Use this option if you want identify active and suppressed groups of genes. GMIEC will computed other scores important 1) to identify the fraction of drugs that are links with a given set of genes in one module (rgd scores) 2) to combine the S-score and the rgd scores.  This options allows: 1) to upload 2 or 4 datasets 2) use the options 1 and 3 described in the previously section.
 
-2. **logic rules + k-mode**: this option does not allow the computation of a s-score, but a score (sad score) that combine the fraction of drugs identified with the levels of genetic alterations identify in a group of genes. 
+2. **logic rules + k-mode**: this option does not allow the computation of a s-score, but a score (sad score) that combine the fraction of drugs identified with the levels of genetic alterations identify in a group of genes. The user can use the output of this analysis to identify groups of genes that are alterated (e.g. copy-number) in a given set of genes. 
+
+Number of clusters (k):
+Define the number of clusters to use for the segmentation of the data after random forest and the logic rules.  The number of clusters depends on the type of data and the length of genes upload (or identify after annotation). For short gene-list (e.g. <50) use a low number of clusters (e.g. 5). Otherwise run GMIEC with more clusters (e.g. 15).
+
