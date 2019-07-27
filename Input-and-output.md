@@ -1,5 +1,6 @@
 ### Input and output
-The input files required by GMIEC are:
+
+## INPUT FILE:
 
 **omics data**: gene-expression, copy-number, epigenetics and mutations data in the form of tab-delimited files. In the case the genetic variants data, the user might create a file with only the mutations of interest (e.g. with deleterious variants).  **A maximum number of two datasets are required to run one analysis with GMIEC.**
 
@@ -18,3 +19,6 @@ The input files required by GMIEC are:
 GMIEC, can be run with different options, other files of input can be provided by the user:
 **bed file**: the user can upload a bed file, tab-delimited, with three columns: chromosome, start, end. 
 **annotation file**: tab-delimited annotation file, important when the user upload a bed file, this can be retrieved from refseq, gencode, ensembl etc.
+
+## OUTPUT FILE:
+The output of GMIEC is a tab delimited file and can be easily open with Microsoft Excel or Libre/Open Office. This output contains the gene modules (gene groups or GMs) and drug modules (drug groups or DMs) identified during the analysis. The output reports also columns containing the scores, that are a quantification of the level of genomic alterations of the genes in GM, and the fraction of drugs linked to  specific GMs. 
