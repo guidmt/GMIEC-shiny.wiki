@@ -6,12 +6,14 @@ Note: GMIEC convert transform the **gene-expression** data in log 2 scale and sc
 
 **drugs-genes table**: a tab delimited file with the association between genes and drugs. The user can create a custom file selecting only the drugs and genes that are important for the disease of interest.**This file is mandatory.**
 
-**clinical data**: a tab delimited file with clinical variables to include in the analysis. **This file is mandatory.** When this file is not available, the user can create one in which the first column contains the id of samples and the other columns contains “false” variables in which the cells containing a string (e.g. not available). 
+**clinical data**: a tab delimited file with clinical variables to include in the analysis. **This file is mandatory.** When this file is not available, the user can create one in which the first column contains the id of samples and the other columns contains “false” variables in which the cells containing a string (e.g. not available).
 
 | sample_id     | false_clinical_variable|
 | ------------- | ------------- |
 | ID1 | "not_available" |
 | ID2 | "not_available" |
+
+**Note: when you create or parse your clinical data file, avoid the usage of column names with the symbol "_". This does not create conflict to GMIEC, but can generate errors in GMIEC-VIS.**
 
 **list of genes**: a list of genes of interest (e.g. genes of a pathway). The list of genes can be directly uploaded by the user. Otherwise if the user provides a file with genomic coordinates, the list of genes is obtained through an annotation step.  
 
