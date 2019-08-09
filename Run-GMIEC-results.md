@@ -23,7 +23,7 @@ The output is a tab-delimited files with the following columns: i) sample ID, ii
 **Heatmap module for patient** 
 
 This application receive as input the tab-delimited file created with 'Parse GMIEC-results'. With this application the user can explore the levels of gene-expression, copy-number variation, methylation of the modules. 
-The user can create a custom file using the modules identify with a different approach from those implemented in 'Parse GMIEC-results'. To create this file are mandatory the following columns: i) sample ID, ii) scores iii) genes in module, iv) drugs in module. The name of the columns must be: patientID, score, genes_in_module,drugs_in_module.
+The user can create a custom file using the modules identify with a different approach from those implemented in 'Parse GMIEC-results'. To create this file are mandatory the following columns: i) sample ID, ii) scores iii) genes in module, iv) drugs in module. The name of the columns must be: patientID, score, genes_in_module, drugs_in_module.
 
 How to run this application:
 1. Upload a table generated with 'Parse GMIEC-results' or a similar table created by the user
@@ -33,5 +33,5 @@ How to run this application:
 5. Upload mutation data
 6. Click on 'Create report!'
 
-**Note:** When the user wants upload only two omics data set (e.g. gene-expression and copy number variation), first click on 'Analysis using two datasets'. Then, select which kind of dataset have been uploaded.
+**Note:** When the user wants upload only two omics data set (e.g. gene-expression and copy number variation), first click on 'Analysis using two datasets'. Then, select which kind of dataset has been uploaded.
 
