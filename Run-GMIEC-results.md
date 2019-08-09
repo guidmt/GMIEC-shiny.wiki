@@ -33,5 +33,5 @@ How to run this application:
 5. Upload mutation data
 6. Click on 'Create report!'
 
-
+**Note:** When the user wants upload only two omics data set (e.g. gene-expression and copy number variation), first click on 'Analysis using two datasets'. Then, select which kind of dataset have been uploaded.
 
