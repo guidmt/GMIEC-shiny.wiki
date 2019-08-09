@@ -35,3 +35,4 @@ How to run this application:
 
 **Note:** When the user wants upload only two omics data set (e.g. gene-expression and copy number variation), first click on 'Analysis using two datasets'. Then, select the type of dataset uploaded.
 
+The user can download an html report clicking on 'Download report html'.
