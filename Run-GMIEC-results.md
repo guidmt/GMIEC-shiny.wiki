@@ -2,7 +2,8 @@
 
 GMIEC-results is the sub-application of GMIEC that allows to simply the output of GMIEC and select automatically a module from each patient of a dataset. This section it is organized in two tabs:'**Parse GMIEC results**' and '**Heatmap module for patient**'.
 
-**Parse GMIEC results** support the user to simply the output of GMIEC and select the module using different criteria:
+**Parse GMIEC results** 
+This application support the user to simply the output of GMIEC and select the module using different criteria:
 With this application the user can:
 
 1. Select only the active modules from the patients
@@ -18,4 +19,9 @@ To run an analysis with GMIEC-results:
 4. Click on 'Create report!' to obtain the a simplified version of the output GMIEC and modules selected.
 
 The output is a tab-delimited files with the following columns: i) sample ID, ii) scores iii) genes in module, iv) drugs in module.
+
+**Heatmap module for patient** 
+This application receive as input the tab-delimited file created with 'Parse GMIEC-results'. With this application the user can explore the levels of gene-expression, copy-number variation, methylation of the modules. 
+The user can create a custom file using the modules identify with a different approach from those implemented in 'Parse GMIEC-results'. To create this file are mandatory the following columns: i) sample ID, ii) scores iii) genes in module, iv) drugs in module. The name of the columns must be: patientID, score, genes_in_module,drugs_in_module.
+
 
