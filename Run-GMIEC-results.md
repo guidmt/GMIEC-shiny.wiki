@@ -18,7 +18,7 @@ To run an analysis with GMIEC-results:
 3. Select which modules do you want select
 4. Click on 'Create report!' to obtain the a simplified version of the output GMIEC and modules selected.
 
-The output is a tab-delimited files with the following columns: i) sample ID, ii) scores iii) genes in module, iv) drugs in module.
+The output is a tab-delimited files with the following columns: i) sample ID, ii) scores iii) genes in module, iv) drugs in module. The file must contain an header with the following strings for column: patientID, score, genes_in_module, drugs_in_module.
 
 **Heatmap module for patient** 
 
