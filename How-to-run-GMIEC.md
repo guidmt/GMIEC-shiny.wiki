@@ -1,6 +1,6 @@
 **To run GMIEC-shine use the follow procedures:**
 
-1. Download GMIEC-shine from the repository
+1. Download GMIEC-shiny from the repository
 2. Copy and paste the following lines:
 
 ```r
