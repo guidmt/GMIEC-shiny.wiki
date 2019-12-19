@@ -5,7 +5,9 @@
 
 library(shiny)
 setwd("/directory/GMIE_shiny2")
+
 options(shiny.fullstacktrace=TRUE)
+
 shinyAppDir(appDir="/directory/GMIE_shiny2")
  
 NOTE: /directory/GMIEC-shiny2 it is the directory in which the user download GMIEC-shiny
