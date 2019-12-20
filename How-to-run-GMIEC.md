@@ -5,13 +5,13 @@
 
 ```r
 library(shiny)
-setwd("/directory/GMIE_shiny2")
+setwd("/directory/GMIEC_shiny2")
 
 options(shiny.fullstacktrace=TRUE)
 
-shinyAppDir(appDir="/directory/GMIE_shiny2")
+shinyAppDir(appDir="/directory/GMIEC_shiny2")
 ```
 
-NOTE: /directory/GMIEC-shiny2 it is the directory in which the user download GMIEC-shiny
+NOTE: /directory/GMIEC_shiny2 it is the directory in which the user download GMIEC-shiny2
 
 The option shiny.fulstacktrace = TRUE it is important to run shiny and handle big datasets.
