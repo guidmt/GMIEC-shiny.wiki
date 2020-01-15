@@ -5,11 +5,13 @@
 
 ```r
 library(shiny)
-setwd("/directory/GMIEC_shiny2")
+library(ComplexHeatmap)
+
+setwd("/directory/GMIEC_shiny2-master")
 
 options(shiny.fullstacktrace=TRUE)
 
-shinyAppDir(appDir="/directory/GMIEC_shiny2")
+shinyAppDir(appDir="/directory/GMIEC_shiny2-master")
 ```
 
 NOTE: /directory/GMIEC_shiny2 it is the directory in which the user download GMIEC-shiny2
