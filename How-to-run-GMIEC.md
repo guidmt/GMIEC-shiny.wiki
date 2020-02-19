@@ -5,7 +5,6 @@
 
 ```r
 library(shiny)
-library(ComplexHeatmap)
 
 setwd("/directory/GMIEC-shiny-master")
 
