@@ -7,7 +7,7 @@
 library(shiny)
 library(ComplexHeatmap)
 
-setwd("/directory/GMIEC_shiny2-master")
+setwd("/directory/GMIEC-shiny-master")
 
 options(shiny.fullstacktrace=TRUE)
 
