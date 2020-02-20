@@ -10,7 +10,7 @@ setwd("/directory/GMIEC-shiny-master")
 
 options(shiny.fullstacktrace=TRUE)
 
-shinyAppDir(appDir="/directory/GMIEC_shiny2-master")
+runApp(launch.browser=TRUE)
 ```
 
 NOTE: /directory/GMIEC_shiny2 it is the directory in which the user download GMIEC-shiny2
