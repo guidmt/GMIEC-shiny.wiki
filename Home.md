@@ -16,5 +16,8 @@ methylation, Chromatin Immuno-Precipitation followed by sequencing (ChIP-seq) da
 * dependencies R packages: shiny, stats,shinydashboard, rmarkdown, klaR, plyr, ChIPpeakAnno, stats, bcp, heatmaply, formattable, kableExtra, ggplot2, pysch, factoextra, randomForest.
 * To install all these packages, use the installation file provided on https://github.com/guidmt/GMIEC-shiny 
 
+A complete manual it is available, click on 'Download' to get the file:
+
+https://github.com/guidmt/GMIEC-shiny/blob/master/GMIEC_user_manual.docx
 
 **The features of GMIEC make it a tool that could be useful in the context of the data integration, data mining and data-exploration at the level of single patient. GMIEC is a tool that is provided only to perform analysis, exploratory analysis in basic and bioinformatic research with a scientific usage. GMIEC was not develop as tool to use in the clinical practice and authors decline each responsibility on its usage.**
