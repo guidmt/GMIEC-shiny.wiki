@@ -8,3 +8,4 @@
 6. **genes_drugs_cancer.txt**: the association file between genes and drugs
 7. **Gene_List.txt**: a file with a list of genes
 
+The data used here were retrieved by the TCGA database at https://www.cancer.gov/tcga.
